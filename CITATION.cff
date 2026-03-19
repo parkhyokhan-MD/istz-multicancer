@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "Park"
     given-names: "Hyokhan"
-repository-code: "https://github.com/parkhyokhan-MD/istz-multicancer"
+url: "https://github.com/parkhyokhan-MD/istz-multicancer"
 license: "MIT"
 version: "1.0.0"
 date-released: 2026-03-19
