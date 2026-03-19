@@ -1,0 +1,35 @@
+sample,cancer,h5ad_path,include,source_accession,coord_source,note,display_name,cancer_label_original,source_type,source_note,raw_data_included,image_available,analysis_status,qc_status,provenance_confidence
+secA_outs,Breast,data/processed_h5ad/secA_outs.h5ad,1,10x_visium_breast,spatial,,secA,Breast,10x_dataset,Source accession not yet locked,False,True,analyzed,,high
+secB_outs,Breast,data/processed_h5ad/secB_outs.h5ad,1,10x_visium_breast,spatial,,secB,Breast,10x_dataset,Source accession not yet locked,False,True,analyzed,,high
+GBM_1,GBM,data/processed_h5ad/GBM_1.h5ad,1,GSE194329,spatial,,GBM_1,GBM,GEO,,False,True,analyzed,,high
+GBM_2,GBM,data/processed_h5ad/GBM_2.h5ad,1,GSE194329,spatial,,GBM_2,GBM,GEO,,False,True,analyzed,,high
+GBM_3,GBM,data/processed_h5ad/GBM_3.h5ad,1,GSE194329,spatial,Figure candidate,GBM_3,GBM,GEO,,False,True,analyzed,,high
+GBM_4,GBM,data/processed_h5ad/GBM_4.h5ad,1,GSE194329,spatial,,GBM_4,GBM,GEO,,False,True,analyzed,,high
+GBM_5_1,GBM,data/processed_h5ad/GBM_5_1.h5ad,1,GSE194329,spatial,,GBM_5_1,GBM,GEO,,False,True,analyzed,,high
+GBM_5_2,GBM,data/processed_h5ad/GBM_5_2.h5ad,1,GSE194329,spatial,,GBM_5_2,GBM,GEO,,False,True,analyzed,,high
+LUNG_1,Lung,data/processed_h5ad/lung_ffpe_ready.h5ad,1,GSE277206,spatial,,LUNG_1,Lung,GEO,,False,True,analyzed,,high
+OV_SP1,Ovary,data/processed_h5ad/SP1.h5ad,1,GSE211956,spatial,,SP1,Ovary,GEO,Working accession not fully locked,False,True,analyzed,,high
+OV_SP2,Ovary,data/processed_h5ad/SP2.h5ad,1,GSE211956,spatial,,SP2,Ovary,GEO,Working accession not fully locked,False,True,analyzed,,high
+OV_SP3,Ovary,data/processed_h5ad/SP3.h5ad,1,GSE211956,spatial,,SP3,Ovary,GEO,Working accession not fully locked,False,True,analyzed,,high
+OV_SP4,Ovary,data/processed_h5ad/SP4.h5ad,1,GSE211956,spatial,,SP4,Ovary,GEO,Working accession not fully locked,False,True,analyzed,,high
+OV_SP5,Ovary,data/processed_h5ad/SP5.h5ad,1,GSE211956,spatial,,SP5,Ovary,GEO,Working accession not fully locked,False,True,analyzed,,high
+OV_SP6,Ovary,data/processed_h5ad/SP6.h5ad,1,GSE211956,spatial,,SP6,Ovary,GEO,Working accession not fully locked,False,True,analyzed,,high
+OV_SP7,Ovary,data/processed_h5ad/SP7.h5ad,1,GSE211956,spatial,,SP7,Ovary,GEO,Working accession not fully locked,False,True,analyzed,,high
+OV_SP8,Ovary,data/processed_h5ad/SP8.h5ad,1,GSE211956,spatial,,SP8,Ovary,GEO,Working accession not fully locked,False,True,analyzed,,high
+PDAC_P1,PDAC,data/processed_h5ad/PDAC_P1.h5ad,1,GSE274103,spatial,,PDAC_P1,PDAC,GEO,,False,True,analyzed,,high
+PDAC_P2,PDAC,data/processed_h5ad/PDAC_P2.h5ad,1,GSE274103,spatial,,PDAC_P2,PDAC,GEO,,False,True,analyzed,,high
+PDAC_P3,PDAC,data/processed_h5ad/PDAC_P3.h5ad,1,GSE274103,spatial,,PDAC_P3,PDAC,GEO,,False,True,analyzed,,high
+PDAC_P4,PDAC,data/processed_h5ad/PDAC_P4.h5ad,1,GSE274103,spatial,Figure candidate,PDAC_P4,PDAC,GEO,,False,True,analyzed,,high
+PDAC_P5,PDAC,data/processed_h5ad/PDAC_P5.h5ad,1,GSE274103,spatial,,PDAC_P5,PDAC,GEO,,False,True,analyzed,,high
+GSM4284316_P2_ST_rep1,skin_SCC,data/processed_h5ad/GSM4284316_P2_ST_rep1.h5ad,1,GSE144239_GSE144240,spatial,,P2-ST-1,CRC,GEO,Originally labeled as CRC in working analysis; relabeled to skin SCC,False,True,analyzed,,high
+GSM4284317_P2_ST_rep2,skin_SCC,data/processed_h5ad/GSM4284317_P2_ST_rep2.h5ad,1,GSE144239_GSE144240,spatial,,P2-ST-2,CRC,GEO,Originally labeled as CRC in working analysis; relabeled to skin SCC,False,True,analyzed,,high
+GSM4284318_P2_ST_rep3,skin_SCC,data/processed_h5ad/GSM4284318_P2_ST_rep3.h5ad,1,GSE144239_GSE144240,spatial,,P2-ST-3,CRC,GEO,Originally labeled as CRC in working analysis; relabeled to skin SCC,False,True,analyzed,,high
+GSM4284319_P5_ST_rep1,skin_SCC,data/processed_h5ad/GSM4284319_P5_ST_rep1.h5ad,1,GSE144239_GSE144240,spatial,,P5-ST-1,CRC,GEO,Originally labeled as CRC in working analysis; relabeled to skin SCC,False,True,analyzed,,high
+GSM4284320_P5_ST_rep2,skin_SCC,data/processed_h5ad/GSM4284320_P5_ST_rep2.h5ad,1,GSE144239_GSE144240,spatial,,P5-ST-2,CRC,GEO,Originally labeled as CRC in working analysis; relabeled to skin SCC,False,True,analyzed,,high
+GSM4284321_P5_ST_rep3,skin_SCC,data/processed_h5ad/GSM4284321_P5_ST_rep3.h5ad,1,GSE144239_GSE144240,spatial,,P5-ST-3,CRC,GEO,Originally labeled as CRC in working analysis; relabeled to skin SCC,False,True,analyzed,,high
+GSM4284322_P9_ST_rep1,skin_SCC,data/processed_h5ad/GSM4284322_P9_ST_rep1.h5ad,1,GSE144239_GSE144240,spatial,,P9-ST-1,CRC,GEO,Originally labeled as CRC in working analysis; relabeled to skin SCC,False,True,analyzed,,high
+GSM4284323_P9_ST_rep2,skin_SCC,data/processed_h5ad/GSM4284323_P9_ST_rep2.h5ad,1,GSE144239_GSE144240,spatial,,P9-ST-2,CRC,GEO,Originally labeled as CRC in working analysis; relabeled to skin SCC,False,True,analyzed,,high
+GSM4284324_P9_ST_rep3,skin_SCC,data/processed_h5ad/GSM4284324_P9_ST_rep3.h5ad,1,GSE144239_GSE144240,spatial,,P9-ST-3,CRC,GEO,Originally labeled as CRC in working analysis; relabeled to skin SCC,False,True,analyzed,,high
+GSM4284325_P10_ST_rep1,skin_SCC,data/processed_h5ad/GSM4284325_P10_ST_rep1.h5ad,1,GSE144239_GSE144240,spatial,,P10-ST-1,CRC,GEO,Originally labeled as CRC in working analysis; relabeled to skin SCC,False,True,analyzed,,high
+GSM4284326_P10_ST_rep2,skin_SCC,data/processed_h5ad/GSM4284326_P10_ST_rep2.h5ad,1,GSE144239_GSE144240,spatial,,P10-ST-2,CRC,GEO,Originally labeled as CRC in working analysis; relabeled to skin SCC,False,True,analyzed,,high
+GSM4284327_P10_ST_rep3,skin_SCC,data/processed_h5ad/GSM4284327_P10_ST_rep3.h5ad,1,GSE144239_GSE144240,spatial,,P10-ST-3,CRC,GEO,Originally labeled as CRC in working analysis; relabeled to skin SCC,False,True,analyzed,,high

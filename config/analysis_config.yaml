@@ -1,0 +1,37 @@
+project_name: ISTZ_package
+seed: 42
+
+run:
+  modes: ["fixed", "semi"]
+  save_per_sample_qc: false
+  continue_on_error: true
+
+preprocessing:
+  min_genes_per_spot: 200
+  gene_min_spots: 10
+  target_sum: 10000.0
+  eps: 1.0e-9
+
+selection:
+  topk: 6
+  min_genes_per_program: 2
+
+smoothing:
+  sigma: 0.8
+
+thresholds:
+  c_quantile: 0.80
+  b_quantile: 0.80
+  g_quantile: 0.60
+  qscale_low: 0.05
+  qscale_high: 0.95
+
+gene_programs:
+  C0: "CD8A"
+  B0: "COL1A1"
+
+  C_FIXED: ["CD8A", "CD8B", "NKG7", "PRF1", "GZMB", "IFNG"]
+  B_FIXED: ["COL1A1", "COL1A2", "COL3A1", "FN1", "LUM", "DCN"]
+
+  C_CANDIDATES: ["CD8A", "CD8B", "NKG7", "PRF1", "GZMB", "IFNG", "GNLY", "CCL5", "CTSW", "TRAC"]
+  B_CANDIDATES: ["COL1A1", "COL1A2", "COL3A1", "FN1", "LUM", "DCN", "POSTN", "ACTA2", "TAGLN", "FAP", "THY1"]

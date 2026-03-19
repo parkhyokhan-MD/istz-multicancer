@@ -1,0 +1,9 @@
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+scikit-learn==1.5.2
+anndata==0.10.8
+scanpy==1.11.1
+matplotlib==3.10.0
+tqdm==4.67.1
+PyYAML==6.0.2

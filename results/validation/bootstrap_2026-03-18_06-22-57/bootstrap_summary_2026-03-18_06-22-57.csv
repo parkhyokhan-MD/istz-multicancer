@@ -1,0 +1,11 @@
+scope,metric,value_1,value_2,note
+overall,baseline_success_samples,13.0,,mode=fixed
+overall,bootstrap_n,5.0,,
+overall,bootstrap_total_runs,65.0,,
+overall,bootstrap_success_runs,0.0,,
+overall,alpha_mean_abs_shift,,,success runs only
+overall,lambda_mean_abs_shift,,,success runs only
+overall,interface_fraction_mean_abs_shift,,,success runs only
+overall,I_bal_mean_abs_shift,,,success runs only
+overall,I_str_mean_abs_shift,,,success runs only
+overall,delta_interface_mean_abs_shift,,,success runs only

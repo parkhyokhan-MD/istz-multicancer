@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "ISTZ multicancer analysis package"
+message: "If you use this repository, please cite the associated manuscript and this package."
+type: software
+authors:
+  - family-names: "Park"
+    given-names: "Hyokhan"
+repository-code: "https://github.com/parkhyokhan-MD/istz-multicancer"
+license: "MIT"
+version: "1.0.0"
+date-released: 2026-03-19
+abstract: >
+  Code, configuration files, validation workflows, figure builders, and
+  processed summary outputs for the analysis of immune-stromal transition zones
+  across multiple public spatial transcriptomic datasets.
+keywords:
+  - spatial transcriptomics
+  - tumor microenvironment
+  - immune-stromal interface
+  - transition zone
+  - multicancer

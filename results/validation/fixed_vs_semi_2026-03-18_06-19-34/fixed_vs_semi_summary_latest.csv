@@ -1,0 +1,42 @@
+scope,metric,value_1,value_2,note
+overall,sample_count,34.0,,total unique samples
+overall,usable_fixed_n,13.0,,status_fixed == success
+overall,usable_semi_n,17.0,,status_semi == success
+overall,usable_both_n,10.0,,fixed and semi both success
+overall,usable_either_n,20.0,,fixed or semi success
+both_usable,alpha_correlation,0.71628293843703,,Pearson correlation between fixed and semi
+both_usable,alpha_mean_abs_diff,0.08287392063472816,,mean absolute difference
+both_usable,alpha_median_abs_diff,0.0403706429740599,,median absolute difference
+both_usable,lambda_correlation,0.6767744831838077,,Pearson correlation between fixed and semi
+both_usable,lambda_mean_abs_diff,0.030887589394937316,,mean absolute difference
+both_usable,lambda_median_abs_diff,0.015076436237800472,,median absolute difference
+both_usable,interface_fraction_correlation,0.8872676059718305,,Pearson correlation between fixed and semi
+both_usable,interface_fraction_mean_abs_diff,0.00046711705672549,,mean absolute difference
+both_usable,interface_fraction_median_abs_diff,0.0003289077781177501,,median absolute difference
+both_usable,I_bal_correlation,0.9361243086514115,,Pearson correlation between fixed and semi
+both_usable,I_bal_mean_abs_diff,59.492326745646054,,mean absolute difference
+both_usable,I_bal_median_abs_diff,54.178863964937115,,median absolute difference
+cancer:Breast,usable_fixed_n,2.0,,
+cancer:Breast,usable_semi_n,1.0,,
+cancer:Breast,usable_both_n,1.0,,
+cancer:Breast,usable_either_n,2.0,,
+cancer:GBM,usable_fixed_n,2.0,,
+cancer:GBM,usable_semi_n,5.0,,
+cancer:GBM,usable_both_n,2.0,,
+cancer:GBM,usable_either_n,5.0,,
+cancer:Lung,usable_fixed_n,1.0,,
+cancer:Lung,usable_semi_n,1.0,,
+cancer:Lung,usable_both_n,1.0,,
+cancer:Lung,usable_either_n,1.0,,
+cancer:Ovary,usable_fixed_n,2.0,,
+cancer:Ovary,usable_semi_n,2.0,,
+cancer:Ovary,usable_both_n,0.0,,
+cancer:Ovary,usable_either_n,4.0,,
+cancer:PDAC,usable_fixed_n,3.0,,
+cancer:PDAC,usable_semi_n,5.0,,
+cancer:PDAC,usable_both_n,3.0,,
+cancer:PDAC,usable_either_n,5.0,,
+cancer:skin_SCC,usable_fixed_n,3.0,,
+cancer:skin_SCC,usable_semi_n,3.0,,
+cancer:skin_SCC,usable_both_n,3.0,,
+cancer:skin_SCC,usable_either_n,3.0,,

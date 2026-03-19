@@ -1,0 +1,14 @@
+sample,cancer,total_runs,success_runs
+secA_outs,Breast,12,12
+secB_outs,Breast,12,12
+GBM_1,GBM,12,12
+GBM_5_1,GBM,12,12
+LUNG_1,Lung,12,12
+OV_SP2,Ovary,12,12
+OV_SP8,Ovary,12,12
+PDAC_P1,PDAC,12,12
+PDAC_P2,PDAC,12,12
+PDAC_P5,PDAC,12,12
+GSM4284319_P5_ST_rep1,skin_SCC,12,12
+GSM4284320_P5_ST_rep2,skin_SCC,12,8
+GSM4284321_P5_ST_rep3,skin_SCC,12,8
